@@ -8,7 +8,7 @@ Vecty is a [React](https://facebook.github.io/react)-like library for [GopherJS]
 
 * Getting Started
     * [Installation](installation)
-    * [Hello world](hello world)
+    * [Hello world](hello-world)
     * Vecty components
     * Vecty elements
     * Vecty properties
