@@ -58,3 +58,34 @@ Voila!
 We have rendered a component!
 
 Niw if you are following the same building and serving steps as we've shown at our [Hello World](hello-world) example, you should see the rendered page at `http://localhost:8080/vecty-example/`
+
+## Documentation
+From the [godoc.org](https://godoc.org/github.com/gopherjs/vecty#Component):
+```txt
+type Component interface {
+        // Render is responsible for building HTML which represents the component.
+        //
+        // If Render returns nil, the component will render as nothing (in reality,
+        // a noscript tag, which has no display or action, and is compatible with
+        // Vecty's diffing algorithm).
+        Render() ComponentOrHTML
+
+        // Context returns the components context, which is used internally by
+        // Vecty in order to store the previous component render for diffing.
+        Context() *Core
+
+        // Has unexported methods.
+}
+    Component represents a single visual component within an application. To
+    define a new component simply implement the Render method and embed the Core
+    struct:
+
+    type MyComponent struct {
+        vecty.Core
+        ... additional component fields (state or properties) ...
+    }
+
+    func (c *MyComponent) Render() vecty.ComponentOrHTML {
+        ... rendering ...
+    }
+```
