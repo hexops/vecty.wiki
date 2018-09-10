@@ -37,7 +37,7 @@ $GOPATH/src/vecty-example/main.go
 
 The development server should serve this page at `http://localhost:8080/vecty-example`
 
-# Explanation
+### Explanation
 
 This code is very simple. We declare one custom Component, and this component
 embeds the `Body`, `Heading1`, and `Text` elements built in to Vecty.
