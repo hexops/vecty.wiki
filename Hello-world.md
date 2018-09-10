@@ -10,8 +10,7 @@ contents.
 package main
 import (
     "github.com/gopherjs/vecty"
-  
-  "github.com/gopherjs/vecty/elem"
+    "github.com/gopherjs/vecty/elem"
 )
  func main() {
     // Set the HTML page title
