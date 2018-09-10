@@ -8,22 +8,36 @@ will render a simple web page. Create a file **main.go** and paste the following
 contents. 
  ```go
 package main
- import (
-	"github.com/gopherjs/vecty"
-	"github.com/gopherjs/vecty/elem"
+import (
+    "github.com/gopherjs/vecty"
+  
+  "github.com/gopherjs/vecty/elem"
 )
  func main() {
-	vecty.SetTitle("Vecty Tutorial")
-	c := &MyComponent{}
-	vecty.RenderBody(c)
+    // Set the HTML page title
+    vecty.SetTitle("Vecty Tutorial")
+   // Declare a new component
+   c := &MyComponent{}
+   // Render the component
+   vecty.RenderBody(c)
 }
- type MyComponent struct {
-	vecty.Core
+
+// Our working component
+type MyComponent struct {
+    // To use it as a vect.Component
+    vecty.Core
 }
- func (c *MyComponent) Render() *vecty.HTML {
-	return elem.Body(
-		elem.Heading1(vecty.Text("Hello, World")),
-	)
+
+func (c *MyComponent) Render() *vecty.HTML {
+   // Return a new elem.Body
+   // It will also replace the existing body element of the target webpage
+    return elem.Body(
+        elem.Heading1(
+            vecty.Text(
+                "Hello, World",
+            ),
+        ),
+    )
 }
 ```
 Since Vecty is built on gopherjs, we can view it right away with the gopherjs 
