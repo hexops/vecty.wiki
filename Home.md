@@ -4,10 +4,10 @@ Welcome to the vecty wiki!
 
 Vecty is a [React](https://facebook.github.io/react)-like library for [GopherJS](https://github.com/gopherjs/gopherjs) so that you can do frontend development in Go instead of writing JavaScript/HTML/CSS.
 
-Before you dive into this, you should know some basic of Golang, Javascript, Html and some frontend knowledge.
+**Before you dive into this, you should know some basic of Golang, Javascript, Html and some frontend knowledge.**
 
 * Getting Started
-    * Installation
+    * [Installation](installation)
     * Hello world
     * Vecty components
     * Vecty elements
