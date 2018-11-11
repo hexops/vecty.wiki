@@ -57,7 +57,7 @@ func main(){
 Voila!
 We have rendered a component!
 
-Niw if you are following the same building and serving steps as we've shown at our [Hello World](hello-world) example, you should see the rendered page at `http://localhost:8080/vecty-example/`
+Now if you are following the same building and serving steps as we've shown at our [Hello World](hello-world) example, you should see the rendered page at `http://localhost:8080/vecty-example/`
 
 ## Documentation
 From the [godoc.org](https://godoc.org/github.com/gopherjs/vecty#Component):
