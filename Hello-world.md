@@ -27,7 +27,7 @@ type MyComponent struct {
     vecty.Core
 }
 
-func (c *MyComponent) Render() *vecty.HTML {
+func (c *MyComponent) Render() vecty.ComponentOrHTML {
    // Return a new elem.Body
    // It will also replace the existing body element of the target webpage
     return elem.Body(
